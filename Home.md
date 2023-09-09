@@ -18,7 +18,7 @@ A combinação desses recursos torna o GMG Reads perfeito para entusiastas da le
 * [Gabriella Silveira Braz](https://github.com/gabisbraz) - 32251335
  
 
-* [Giovana Liao](https://github.com/giovanaliao) -
+* [Giovana Liao](https://github.com/giovanaliao) - 32244010
  
 
 * [Maria Julia Pádua](https://github.com/majupadua) - 
@@ -28,3 +28,6 @@ A combinação desses recursos torna o GMG Reads perfeito para entusiastas da le
 * Gabriella
  
    Sou estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, e atualmente estou no 4° semestre. Sempre gostei muito de tecnologia, então escolher o curso foi uma decisão fácil. Embora minha área preferida seja back-end e ame programar em Python e Java, tenho experiência com JavaScript, Angular, CSS e HTML. Já tive a oportunidade de realizer um estágio em Engenharia de Software na RBR Asset, onde participei do processo de criação de 3 softwares internos para a empresa. Atualmente sou estágiaria na área de Data & Analytics no Itaú. Gosto muito de dançar, ler, programar e descobrir novas séries.
+
+* Giovana
+   Também estudante no 4° semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Escolhi a área considerando a alta empregabilidade e flexibilidade além do crescimento da área. Em relação aos meus interesses na área, ainda não possuo muita experiência para dizer ao certo em que área desejo atuar, mas tenho muito interesse tanto na área de front-end quanto de back-end. Tenho conhecimento das linguagens de programação Python, Java e C mas pretendo aprender também futuramente HTML, CSS e JavaScript. Referente aos meus hobbies gosto muito de ler, jogar videogames e ouvir música no meu tempo livre. 
