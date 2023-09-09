@@ -18,10 +18,10 @@ A combinação desses recursos torna o GMG Reads perfeito para entusiastas da le
 * [Gabriella Silveira Braz](https://github.com/gabisbraz) - 32251335
  
 
-* Giovana Liao -
+* [Giovana Liao](https://github.com/giovanaliao) -
  
 
-* Maria Julia Pádua - 
+* [Maria Julia Pádua](https://github.com/majupadua) - 
 
 ### Sobre nós
 
