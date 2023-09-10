@@ -1,5 +1,5 @@
 # GMG Reads
-A seguinte documentação serve como parte avaliativa da matéria de Projeto de Software da FCI - 2°/2023 ministrada pela professora Ana Paula.
+A seguinte documentação serve como parte avaliativa da matéria de Projeto de Software da FCI - 2°/2023 ministrada pela professora Ana Claudia Rossi.
 
 ## Sobre o projeto
  
@@ -31,8 +31,12 @@ A combinação desses recursos torna o GMG Reads perfeito para entusiastas da le
 
 * Giovana
 
-   Também estudante no 4° semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Escolhi a área considerando a alta empregabilidade e flexibilidade além do crescimento da área. Em relação aos meus interesses na área, ainda não possuo muita experiência para dizer ao certo em que área desejo atuar, mas tenho muito interesse tanto na área de front-end quanto de back-end. Tenho conhecimento das linguagens de programação Python, Java e C mas pretendo aprender também futuramente HTML, CSS e JavaScript. Referente aos meus hobbies gosto muito de ler, jogar videogames e ouvir música no meu tempo livre. 
+   Estou cursando o 4º semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Optei por essa área devido às oportunidades de emprego e à versatilidade que ela oferece, além do seu contínuo crescimento. Ainda não possuo experiência profissional, mas tenho muito interesse na área de desenvolvimento de software, tanto front-end quanto back-end. Sei programar em Python, Java, C e pretendo aprender mais sobre HTML, CSS e JavaScript. Em meu tempo livre gosto muito de ler, jogar videogames e ouvir música. 
 
 * Maria Julia 
 
-  Estudante no 4° semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Escolhi essa área pela alta empregabilidade e oportunidades fora do país. Meus interesses na área, até o momento, foram a parte de front-end, Banco de Dados e Projeto de Software. Tenho conhecimento nas linguagens de programação Python, C e Java e pretendo aprender mais sobre HTML e SQL. Eu adoro ler, ouvir música, assistir filmes e séries, cozinhar, me exercitar e aprender coisas novas. 
+  Estou no 4º semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Escolhi essa área pela alta empregabilidade e oportunidades fora do país. Meus interesses na área, até o momento, foram front-end, Banco de Dados e Projeto de Software. Tenho conhecimento nas linguagens de programação Python, C e Java e pretendo aprender mais sobre HTML e SQL. Adoro ler, ouvir música, assistir filmes e séries, cozinhar, me exercitar e aprender coisas novas. 
+
+* Giovana
+ 
+Estou cursando o 4º semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Optei por essa área devido às oportunidades de emprego e à versatilidade que ela oferece, além do seu contínuo crescimento. Tenho interesse tanto na área de front-end quanto de back-end, embora ainda não tenha decidido completamente meu foco. Possuo conhecimento em Python, Java e C, e planejo aprender HTML, CSS e JavaScript no futuro. Fora da computação, sou uma ávida leitora, gamer e amante da música.
