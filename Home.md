@@ -36,7 +36,3 @@ A combinação desses recursos torna o GMG Reads perfeito para entusiastas da le
 * Maria Julia 
 
   Estou no 4º semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Escolhi essa área pela alta empregabilidade e oportunidades fora do país. Meus interesses na área, até o momento, foram front-end, Banco de Dados e Projeto de Software. Tenho conhecimento nas linguagens de programação Python, C e Java e pretendo aprender mais sobre HTML e SQL. Adoro ler, ouvir música, assistir filmes e séries, cozinhar, me exercitar e aprender coisas novas. 
-
-* Giovana
- 
-Estou cursando o 4º semestre de Ciência da Computação na Universidade Presbiteriana Mackenzie. Optei por essa área devido às oportunidades de emprego e à versatilidade que ela oferece, além do seu contínuo crescimento. Tenho interesse tanto na área de front-end quanto de back-end, embora ainda não tenha decidido completamente meu foco. Possuo conhecimento em Python, Java e C, e planejo aprender HTML, CSS e JavaScript no futuro. Fora da computação, sou uma ávida leitora, gamer e amante da música.
