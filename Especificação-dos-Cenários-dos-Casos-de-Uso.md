@@ -21,4 +21,23 @@ R7. O sistema deve se comunicar com o Sistema de Faturamento para informar o sta
 Algumas regras iniciais do negócio também foram identificadas para o sistema. Essas regras são descritas a seguir:]
  
 #### Choque de livros em pastas (RN01)
-* **Descrição**: Um livro não pode estar em mais de uma pasta (categoria)
+* **Descrição:** Um livro não pode estar em mais de uma pasta (categoria)
+ 
+#### Indicações de livros (RN02)
+* **Descrição:** Um usuário apenas conseguirá ter acesso a indicações de livros, quando tiver 10 livros em sua estante de “lidos”
+ 
+#### Adicionar avaliação (RN03)
+* **Descrição:** Um usuário só poderá adicionar uma avaliação quando mover o livro para a estante “lidos”
+ 
+#### Finalizar o carrinho de compras (RN04)
+* **Descrição:** O(s) livro(s) deve(m) estar disponível no estoque da loja, caso contrário um aviso deve aparecer ao usuário indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de usuário devem estar preenchidas.
+
+#### Aprovação da compra (RN05) 
+* **Descrição:** A compra só deve ser aprovada quando o sistema de faturamento verificar que os dados fornecidos do usuário e cartão são válidos.
+ 
+#### Criação de conta (RN06)
+* **Descrição:** Um email não pode ser utilizado em mais de uma conta, ou seja, um email só pode estar conectado a uma conta.
+ 
+#### Registrar um livro (RN07)
+* **Descrição:** O autor não pode registrar um livro que já existe no banco de dados
+ 
