@@ -1,0 +1,20 @@
+## Descrição da situação
+O estudo de caso constitui-se de uma loja de livros que precisa de uma aplicação web / mobile para servir como loja virtual e rede social de controle de leitura para leitores. Após o levantamento de requisitos inicial desse sistema, os analistas chegaram à seguinte lista de requisitos funcionais: 
+
+R1. O sistema deve permitir a compra de livros disponíveis em estoque pela loja.
+ 
+R2. O sistema deve permitir que o usuário armazene livros em pastas (categorias): “lidos”, “quero ler”, e “lendo”.
+  
+R3. O sistema deve manter informações cadastrais sobre os livros.
+ 
+R4. O sistema deve permitir que os usuários realizem avaliações e comentários sobre os livros.
+ 
+R5. O sistema deve se comunicar com o Sistema de cadastro para obter dados cadastrais dos usuários para manter o histórico de compras e leitura.
+ 
+R6. O sistema deve se comunicar com o Sistema de Faturamento para informar transações realizadas pelos usuários. 
+ 
+R7. O sistema deve se comunicar com o Sistema de Faturamento para informar o status da compra. 
+
+--- 
+ 
+## Regras do Negócio
