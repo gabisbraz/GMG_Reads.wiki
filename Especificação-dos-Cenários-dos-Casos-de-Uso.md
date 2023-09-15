@@ -205,7 +205,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 
 #### Loja
 
-**1. Aprovar a Compra(CSU9)**
+**1. Aprovar a Compra(CSU09)**
    - **Sumário →** Verifica com o sistema de faturamento se o pagamento foi feito e aprova a compra
    - **Ator primário →** Loja
    - **Ator secundário →** Sistema de faturamento
