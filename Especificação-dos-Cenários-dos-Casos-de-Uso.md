@@ -18,3 +18,7 @@ R7. O sistema deve se comunicar com o Sistema de Faturamento para informar o sta
 --- 
  
 ## Regras do Negócio
+Algumas regras iniciais do negócio também foram identificadas para o sistema. Essas regras são descritas a seguir:]
+ 
+#### Choque de livros em pastas (RN01)
+* **Descrição**: Um livro não pode estar em mais de uma pasta (categoria)
