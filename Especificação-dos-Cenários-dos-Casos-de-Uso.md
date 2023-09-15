@@ -72,7 +72,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Fluxo Alternativo (2):** Caso o livro já esteja em alguma prateleira existente (conforme regra RN00)
      1. O sistema apresenta as prateleiras disponíveis e prossegue para o passo 3
    - **Pós-condições:** O livro foi inserido em uma prateleira ou mudado de prateleira
-   - **Regras de Negócio:** Não pode colocar um livro em mais de uma prateleira(RN00)
+   - **Regras de Negócio:** Não pode colocar um livro em mais de uma prateleira (RN00)
 
 
  
