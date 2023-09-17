@@ -56,8 +56,6 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 * **Loja:** fornece dados sobre estoque e é responsável pelas etapas, desde a disponibilidade do livro até o transporte dele ao cliente. 
 * **Autor:** além de leitor, é também responsável por cadastrar novos livros (de sua autoria).
 
---- 
- 
 ### Descrição de Casos de Uso
  
 #### Usuário
@@ -246,29 +244,17 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pré-condições:**
      - O usuário pagou a compra
    - **Fluxo Principal:**
-     1. 
-     2. 
+     1. O usuário insere na plataforma as informações necessárias para compra (número de cartão de crédito/débito)
+     2. Sistema de faturamento identifica ou não se as informações fornecidas são válidas
+     3. Caso informações válidas, o cliente recebe um aviso alertando que a compra foi aprovada
    - **Fluxo Alternativo ( ):** A compra não foi aprovada
-   - **Pós-condição: 
-   - **Regras de Negócio: (RN05)
-
-
-**2. Gera o Boleto (CSU12)**
-   - **Sumário →** O sistema de faturamento gera o boleto da compra
-   - **Ator primário →** Sistema de Faturamento
-   - **Ator secundário →** Loja
-   - **Pré-condições:**
-     - Uma compra foi feita
-     - O pagamento foi aprovado
-   - **Fluxo Principal:**
-     1. 
-     2. 
-   - **Pós-condição:** O boleto é gerado
+     1. Um aviso é emitido ao usuário informando que algo deu errado em sua compra
+   - **Pós-condição: A compra é faturada e começa a ser preparada para ser despachada para o cliente
    - **Regras de Negócio: (RN05)
 
 #### Sistema de Cadastro
 
-**1. Cadastrar uma conta (CSU13)**
+**1. Cadastrar uma conta (CSU12)**
    - **Sumário →** O usuário cria uma conta
    - **Ator primário →** Usuário
    - **Ator secundário →** Sistema de cadastro
