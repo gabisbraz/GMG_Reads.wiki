@@ -219,7 +219,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
      2. Retorna ao usuário que a conta não foi aprovada
      3. Cancela a compra
    - **Pós-condição: A compra foi aprovada ou foi cancelada
-   - **Regras de Negócio: RN05
+   - **Regras de Negócio: A compra só deve ser aprovada quando o sistema de faturamento verificar que os dados fornecidos do usuário e cartão são válidos (RN05)
 
 
 **2. Disponibiliza e Atualiza o Status do Pedido (CSU10)**
@@ -250,7 +250,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Fluxo Alternativo ( ):** A compra não foi aprovada
      1. Um aviso é emitido ao usuário informando que algo deu errado em sua compra
    - **Pós-condição: A compra é faturada e começa a ser preparada para ser despachada para o cliente
-   - **Regras de Negócio: (RN05)
+   - **Regras de Negócio: A compra só deve ser aprovada quando o sistema de faturamento verificar que os dados fornecidos do usuário e cartão são válidos (RN05)
 
 #### Sistema de Cadastro
 
