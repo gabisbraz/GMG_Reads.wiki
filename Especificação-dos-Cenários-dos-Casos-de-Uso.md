@@ -58,7 +58,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 
 ### Descrição de Casos de Uso
  
-#### Usuário
+#### Cliente
 **1. Colocar o livro na lista de desejo (CSU00)**
    - **Sumário →** O usuário adiciona um livro na prateleira 
    - **Ator Primário →** Usuário
@@ -169,7 +169,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição:** Um novo livro é adicionado ao sistema
    - **Regras de Negócio:** O autor não pode registrar um livro que já existe no banco de dados (RN07)
 
-#### Loja
+#### Logística
 
 **1. Aprovar a Compra(CSU09)**
    - **Sumário →** Verifica com o sistema de faturamento se o pagamento foi feito e aprova a compra
@@ -189,7 +189,6 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição: A compra foi aprovada ou foi cancelada
    - **Regras de Negócio: A compra só deve ser aprovada quando o sistema de faturamento verificar que os dados fornecidos do usuário e cartão são válidos (RN05)
 
-
 **2. Disponibiliza e Atualiza o Status do Pedido (CSU10)**
    - **Sumário →** o sistema mostra o estado do pedido
    - **Ator primário →** Loja
@@ -203,9 +202,9 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Regras de Negócio:** N/A
 
 
-#### Sistema de Faturamento
+#### Sistema Financeiro
 
-**1. Aprova a Compra (CSU11)**
+**1. Validar Pagamento (CSU10)**
    - **Sumário →** O sistema de faturamento verifica se o meio de pagamento é válido
    - **Ator primário →** Sistema de faturamento
    - **Ator secundário →** Usuário
@@ -220,9 +219,10 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição: A compra é faturada e começa a ser preparada para ser despachada para o cliente
    - **Regras de Negócio: A compra só deve ser aprovada quando o sistema de faturamento verificar que os dados fornecidos do usuário e cartão são válidos (RN05)
 
-#### Sistema de Cadastro
 
-**1. Cadastrar uma conta (CSU12)**
+#### Sistema de Validação de Cadastro
+
+**1. Cadastrar uma conta (CSU11)**
    - **Sumário →** O usuário cria uma conta
    - **Ator primário →** Usuário
    - **Ator secundário →** Sistema de cadastro
