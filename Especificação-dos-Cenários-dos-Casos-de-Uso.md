@@ -1,39 +1,35 @@
 ## Descrição da situação
-O estudo de caso constitui-se de uma loja de livros que precisa de uma aplicação web / mobile para servir como loja virtual e rede social de controle de leitura para leitores. Após o levantamento de requisitos inicial desse sistema, os analistas chegaram à seguinte lista de requisitos funcionais: 
+O estudo de caso constitui-se de uma loja de livros que precisa de uma aplicação web / mobile para servir como loja virtual. Após o levantamento de requisitos inicial desse sistema, os analistas chegaram à seguinte lista de requisitos funcionais: 
 
 **R1.** O sistema deve permitir a compra de livros disponíveis em estoque pela loja.
  
-**R2.** O sistema deve permitir que o usuário armazene livros em pastas (categorias): “lidos”, “quero ler”, e “lendo”.
+**R2.** O sistema deve permitir que o usuário adicione livros no carrinho de compra.
+
+**R3.** O sistema deve permitir que o usuário categorize livros como "desejado" (lista de desejo). 
   
-**R3.** O sistema deve manter informações cadastrais sobre os livros.
+**R4.** O sistema deve manter informações cadastrais sobre os livros.
  
-**R4.** O sistema deve permitir que os usuários realizem avaliações e comentários sobre os livros.
+**R5.** O sistema deve permitir que os usuários realizem avaliações e comentários sobre os livros.
  
-**R5.** O sistema deve se comunicar com o Sistema de cadastro para obter dados cadastrais dos usuários para manter o histórico de compras e leitura.
+**R6.** O sistema deve se comunicar com o Sistema de validação de cadastro para obter informações dos usuários para manter o histórico de compras.
  
-**R6.** O sistema deve se comunicar com o Sistema de Faturamento para informar transações realizadas pelos usuários. 
+**R7.** O sistema deve se comunicar com o Sistema financeira para informar transações realizadas pelos usuários. 
  
-**R7.** O sistema deve se comunicar com o Sistema de Faturamento para informar o status da compra. 
+**R7.** O sistema deve se comunicar com a Logística para informar o status da compra. 
 
 --- 
  
 ## Regras do Negócio
-Algumas regras iniciais do negócio também foram identificadas para o sistema. Essas regras são descritas a seguir:]
- 
-#### Choque de livros em pastas (RN01)
-* **Descrição:** Um livro não pode estar em mais de uma pasta (categoria)
- 
-#### Indicações de livros (RN02)
-* **Descrição:** Um usuário, apenas conseguirá ter acesso a indicações de livros, quando tiver a partir de 10 livros em sua estante de “lidos" e que foram avaliados.
- 
-#### Adicionar avaliação (RN03)
-* **Descrição:** Um usuário só poderá adicionar uma avaliação quando mover o livro para a estante “lidos”.
- 
-#### Finalizar o carrinho de compras (RN04)
-* **Descrição:** O(s) livro(s) deve(m) estar disponível no estoque da loja, caso contrário um aviso deve aparecer ao usuário indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de usuário devem estar preenchidas.
+Algumas regras iniciais do negócio também foram identificadas para o sistema. Essas regras são descritas a seguir:
 
-#### Aprovação da compra (RN05) 
-* **Descrição:** A compra só deve ser aprovada quando o sistema de faturamento verificar que os dados fornecidos do usuário e cartão são válidos.
+#### Indicações de livros (RN01)
+* **Descrição:** Um usuário, apenas conseguirá ter acesso a indicações de livros individuais, quando tiver adicionado a partir de 1 livro em sua lista de desejo ou carrinho de compra.
+  
+#### Finalizar o carrinho de compras (RN02)
+* **Descrição:** O(s) livro(s) deve(m) estar disponível(eis) no estoque da loja, caso contrário um aviso deve aparecer ao usuário indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de usuário devem estar preenchidas.
+
+#### Aprovação da compra (RN03) 
+* **Descrição:** A compra só deve ser aprovada quando o sistema financeiro verificar que os dados fornecidos do usuário e cartão são válidos.
  
 #### Criação de conta (RN06)
 * **Descrição:** Um email não pode ser utilizado em mais de uma conta.
@@ -150,7 +146,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 
 #### Autor
 
-**1. Registra um novo livro no sistema (CSU08)**
+**1. Publica novo livro no sistema (CSU08)**
    - **Sumário →** O autor adiciona um novo livro no sistema
    - **Ator primário →** Autor
    - **Autor secundário →** Sistema de cadastro
@@ -171,25 +167,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 
 #### Logística
 
-**1. Aprovar a Compra(CSU09)**
-   - **Sumário →** Verifica com o sistema de faturamento se o pagamento foi feito e aprova a compra
-   - **Ator primário →** Loja
-   - **Ator secundário →** Sistema de faturamento
-   - **Pré-condições:**
-     - Precisa ter sido feito um pedido
-   - **Fluxo Principal:**
-     1. O sistema recebe o pedido
-     2. Verifica se a forma de pagamento é válido
-     3. Recebe o pagamento
-     4. Aprova a compra
-   - **Fluxo alternativo (2):** A forma de pagamento não é válida
-     1. O sistema mostra o problema ocorrido na forma de pagamento
-     2. Retorna ao usuário que a conta não foi aprovada
-     3. Cancela a compra
-   - **Pós-condição: A compra foi aprovada ou foi cancelada
-   - **Regras de Negócio: A compra só deve ser aprovada quando o sistema de faturamento verificar que os dados fornecidos do usuário e cartão são válidos (RN05)
-
-**2. Disponibiliza e Atualiza o Status do Pedido (CSU10)**
+**1. Disponibiliza e Atualiza o Status do Pedido (CSU10)**
    - **Sumário →** o sistema mostra o estado do pedido
    - **Ator primário →** Loja
    - **Pré-condições:**
@@ -206,7 +184,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 
 **1. Validar Pagamento (CSU10)**
    - **Sumário →** O sistema de faturamento verifica se o meio de pagamento é válido
-   - **Ator primário →** Sistema de faturamento
+   - **Ator primário →** Sistema financeiro
    - **Ator secundário →** Usuário
    - **Pré-condições:**
      - O usuário pagou a compra
