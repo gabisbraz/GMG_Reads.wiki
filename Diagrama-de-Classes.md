@@ -1,6 +1,6 @@
 ## Diagrama de Classes
  
-![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/ff15a83e-eed6-4732-a414-9d49fd626de4)
+![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/7daed8a4-2b52-473b-b897-bba1a05be257)
 
 ## Dicionário do modelo
 1. Livro: Representa um livro disponível.
