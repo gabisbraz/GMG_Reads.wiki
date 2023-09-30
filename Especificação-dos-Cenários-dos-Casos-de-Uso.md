@@ -3,17 +3,17 @@ O estudo de caso constitui-se de uma loja de livros que precisa de uma aplicaç�
 
 **R1.** O sistema deve permitir a compra de livros disponíveis em estoque pela loja.
  
-**R2.** O sistema deve permitir que o usuário adicione livros no carrinho de compra.
+**R2.** O sistema deve permitir que o cliente adicione livros no carrinho de compra.
 
-**R3.** O sistema deve permitir que o usuário categorize livros como "desejado" (lista de desejo). 
+**R3.** O sistema deve permitir que o cliente categorize livros como "desejado" (lista de desejo). 
   
 **R4.** O sistema deve manter informações cadastrais sobre os livros.
  
-**R5.** O sistema deve permitir que os usuários realizem avaliações e comentários sobre os livros.
+**R5.** O sistema deve permitir que os clientes realizem avaliações e comentários sobre os livros.
  
-**R6.** O sistema deve se comunicar com o Sistema de validação de cadastro para obter informações dos usuários para manter o histórico de compras.
+**R6.** O sistema deve se comunicar com o Sistema de validação de cadastro para obter informações dos clientes para manter o histórico de compras.
  
-**R7.** O sistema deve se comunicar com o Sistema financeira para informar transações realizadas pelos usuários. 
+**R7.** O sistema deve se comunicar com o Sistema financeira para informar transações realizadas pelos clientes. 
  
 **R7.** O sistema deve se comunicar com a Logística para informar o status da compra. 
 
@@ -23,22 +23,26 @@ O estudo de caso constitui-se de uma loja de livros que precisa de uma aplicaç�
 Algumas regras iniciais do negócio também foram identificadas para o sistema. Essas regras são descritas a seguir:
 
 #### Indicações de livros (RN01)
-* **Descrição:** Um usuário, apenas conseguirá ter acesso a indicações de livros individuais, quando tiver adicionado a partir de 1 livro em sua lista de desejo ou carrinho de compra.
+* **Descrição:** Um cliente, apenas conseguirá ter acesso a indicações de livros individuais, quando tiver adicionado a partir de 1 livro em sua lista de desejo ou carrinho de compra.
   
 #### Finalizar o carrinho de compras (RN02)
-* **Descrição:** O(s) livro(s) deve(m) estar disponível(eis) no estoque da loja, caso contrário um aviso deve aparecer ao usuário indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de usuário devem estar preenchidas.
+* **Descrição:** O(s) livro(s) deve(m) estar disponível(eis) no estoque da loja, caso contrário um aviso deve aparecer ao cliente indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de cliente devem estar preenchidas.
 
 #### Aprovação da compra (RN03) 
-* **Descrição:** A compra só deve ser aprovada quando o sistema financeiro verificar que os dados fornecidos do usuário e cartão são válidos.
+* **Descrição:** A compra só deve ser aprovada quando o sistema financeiro verificar que os dados fornecidos do cliente e cartão são válidos.
  
-#### Criação de conta (RN06)
+#### Criação de conta (RN04)
 * **Descrição:** Um email não pode ser utilizado em mais de uma conta.
  
-#### Registrar um livro (RN07)
+#### Registrar um livro (RN05)
 * **Descrição:** O autor não pode registrar um livro que já existe no banco de dados.
  
-#### Cancelamento do pedido (RN08)
+#### Cancelamento do pedido (RN06)
 * **Descrição:** O pedido não pode ser cancelado se o livro saiu para a entrega
+
+#### Preparo dos produtos pela logística (RN07)
+* **Descrição:** Os produtos só são separados quando a Logística recebe a validação do pagamento pelo Sistema Financeiro.
+
   
 ---
 
@@ -48,8 +52,8 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 
 * **Cliente:** indivíduo que utilizará o sistema para compra de livros e controle de leituras.
 * **Autor:** além de leitor, é também responsável por cadastrar novos livros (de sua autoria).
-* **Sistema de Validação de Cadastro:** este sistema legado é responsável por fornecer informações cadastrais sobre os usuários.  
-* **Sistema de Financeiro:** este sistema legado tem interesse em obter informações referentes aos métodos de pagamento dos usuários para realizar o controle de pedidos.
+* **Sistema de Validação de Cadastro:** este sistema legado é responsável por fornecer informações cadastrais sobre os clientes.  
+* **Sistema de Financeiro:** este sistema legado tem interesse em obter informações referentes aos métodos de pagamento dos clientes para realizar o controle de pedidos.
 * **Logística:** fornece dados sobre estoque e é responsável pelas etapas, desde a disponibilidade do livro até o transporte dele ao cliente. 
 
 ### Descrição de Casos de Uso
@@ -57,169 +61,179 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 #### Cliente
  
 **1. Colocar o livro na lista de desejo (CSU00)**
-   - **Sumário →** O usuário adiciona um livro na prateleira 
-   - **Ator Primário →** Usuário
+   - **Sumário →** O cliente adiciona um livro na lista de desejo
+   - **Ator Primário →** Cliente
    - **Pré-condições:**
-     - O usuário deve estar registrado no sistema (log in)
+     - O cliente deve estar registrado no sistema (log in)
      - O livro deve existir no banco de dados
    - **Fluxo Principal:**
      1. O leitor seleciona o livro desejado
-     2. Sistema apresenta as prateleiras existentes (lidos, lendo, aguardando leitura)
-     3. Leitor escolhe a prateleira que deseja “guardar” o livro e confirma
-     4. O sistema confirma a “inserção” do livro na prateleira
-   - **Fluxo Alternativo (2):** Caso o livro já esteja em alguma prateleira existente (conforme regra RN00)
-     1. O sistema apresenta as prateleiras disponíveis e prossegue para o passo 3
-   - **Pós-condições:** O livro foi inserido em uma prateleira ou mudado de prateleira
-   - **Regras de Negócio:** Não pode colocar um livro em mais de uma prateleira (RN00)
+     2. Leitor adiciona o livro a lista
+   - **Pós-condições:** O livro foi inserido na lista de desejo
 
-**2. Adicionar Avaliação (CSU02)**
-   - **Sumário →** O usuário avalia (dá uma nota) o livro
-   - **Ator primário →** Usuário
-   - **Pré-condições:**
-     - O usuário deve ter lido o livro, ou seja, o livro tem que estar na prateleira “lido”
+**2. Adicionar Avaliação (CSU01)**
+   - **Sumário →** O cliente avalia o livro
+   - **Ator primário →** Cliente
    - **Fluxo Principal:**
-     1. O usuário seleciona o livro
-     2. O usuário adiciona o livro na prateleira “lido”
-     3. O usuário adiciona uma avaliação
-     4. O sistema registra a avaliação
+     1. O cliente seleciona o livro
+     2. O cliente adiciona uma avaliação
+     3. O sistema registra a avaliação
    - **Pós-condição:** O livro é avaliado
-   - **Regras de Negócio:** Um usuário só poderá adicionar uma avaliação quando mover o livro para a estante “lidos” (RN03)
 
-**3. Visualizar recomendações (CSU04)**
-   - **Sumário →** O usuário visualiza suas recomendações
-   - **Ator primário →** Usuário
-   - **Pré-condições:**
-     - O usuário deverá ter avaliado pelo menos 10 livros
+**3. Visualizar recomendações (CSU02)**
+   - **Sumário →** O cliente visualiza suas recomendações
+   - **Ator primário →** Cliente
    - **Fluxo Principal:**
-     1. O sistema gera uma lista de recomendações com base nos livros avaliados
-     2. O usuário escolhe um gênero o qual deseja visualizar recomendações
-   - **Fluxo Alternativo (1):** O usuário não possui avaliações boas de livros
+     1. O sistema gera uma lista de recomendações com base nos livros da lista de desejo ou carrinho de compra
+     2. O cliente escolhe um gênero o qual deseja visualizar recomendações
    - **Pós-condição:** É disponibilizado uma lista de livros recomendados
-   - **Regras de Negócio:** Um usuário, apenas conseguirá ter acesso a indicações de livros, quando tiver a partir de 10 livros em sua estante de “lidos" e que foram avaliados (RN02)
+   - **Regras de Negócio:** Um cliente, apenas conseguirá ter acesso a indicações de livros individuais, quando tiver adicionado a partir de 1 livro em sua lista de desejo ou carrinho de compra (RN01)
 
-**4. Adicionar Livro no Carrinho de Compras (CSU05)**
-   - **Sumário →** O usuário adiciona o livro selecionado no carrinho de compras
-   - **Ator primário →** Usuário
-   - **Ator secundário →** Loja
+**4. Adicionar Livro no Carrinho de Compras (CSU03)**
+   - **Sumário →** O cliente adiciona o livro selecionado no carrinho de compras
+   - **Ator primário →** Cliente
    - **Pré-condições:**
-     - O usuário deve estar registrado no sistema (log in)
-     - O livro deverá estar disponível na loja (estoque)
+     - O cliente deve estar registrado no sistema (Sistema de validação de cadastro)
+     - O livro deverá estar disponível na loja (Logística)
    - **Fluxo Principal:**
-     1. O usuário seleciona o livro que deseja comprar
+     1. O cliente seleciona o livro que deseja comprar
      2. Adiciona o livro ao carrinho
    - **Pós-condição:** O livro é adicionado no carrinho de compras
-   - **Regras de Negócio:** O(s) livro(s) deve(m) estar disponível no estoque da loja, caso contrário um aviso deve aparecer ao usuário indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de usuário devem estar preenchidas (RN04)
+   - **Regras de Negócio:** O(s) livro(s) deve(m) estar disponível no estoque da loja, caso contrário um aviso deve aparecer ao cliente indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de cliente devem estar preenchidas (RN02)
 
-**5. Realizar pedido (CSU06)**
-   - **Sumário →** O usuário finaliza e paga sua compra
-   - **Ator primário →** Usuário
-   - **Ator secundário →** Loja
-   - **Ator terciário →** Sistema de faturamento
+**5. Realizar pedido (CSU04)**
+   - **Sumário →** O cliente finaliza e paga sua compra
+   - **Ator primário →** Cliente
+   - **Ator secundário →** Logística
+   - **Ator terciário →** Sistema Financeiro
    - **Pré-condições:**
      - O livro está disponível no estoque da loja
-     - O livro estava no carrinho de compras
+     - O livro foi adicionado no carrinho de compras
      - As informações de pagamento foram preenchidas
    - **Fluxo Principal:**
-     1. O usuário seleciona “Finalizar a compra”
-     2. O usuário adiciona as informações do pagamento
-     3. O usuário confirma as informações
-     4. O pedido/compra é feito
-   - **Pós-condição:** A compra é finalizada e o usuário foi direcionado para acompanhar o status do pedido
-   - **Regras de Negócio:** N/A
+     1. O cliente seleciona “Finalizar a compra”
+     2. O cliente adiciona as informações do pagamento
+     3. O cliente confirma as informações
+     4. O pedido é realizado e mandado para aprovação no Sistema Financeiro
+   - **Pós-condição:** A compra é finalizada e o cliente é direcionado para acompanhar o status do pedido
 
-**6. Cancelar o Pedido (CSU07)**
-   - **Sumário →** O usuário cancela o pedido feito
-   - **Ator primário →** Usuário
-   - **Ator secundário →** Loja
-   - **Ator terciário →** Sistema de faturamento
+**6. Cancelar o Pedido (CSU05)**
+   - **Sumário →** O cliente cancela o pedido feito
+   - **Ator primário →** Cliente
+   - **Ator secundário →** Logística
+   - **Ator terciário →** Sistema Financeiro
    - **Pré-condições:**
      - Um pedido foi feito e aprovado
      - O livro não saiu para a entrega
    - **Fluxo Principal:**
      1. É enviada uma solicitação de cancelamento do pedido
-     2. O sistema de faturamento verifica o estado do pedido
+     2. O sistema Financeiro verifica o estado do pedido
      3. Realiza o cancelamento do pedido
-     4. Reembolsa o valor do pedido ao usuário
+     4. Reembolsa o valor do pedido ao cliente
    - **Fluxo Alternativo (2):** O pedido já saiu pra entrega e não pode ser cancelado
-     - O sistema de faturamento avisa ao usuário que o pedido não pode ser cancelado
+     - Logística avisa o cliente que o pedido não pode ser cancelado
    - **Pós-condição:** O pedido é cancelado
-   - **Regras de Negócio:** O pedido não pode ser cancelado se o livro saiu para a entrega (RN08)
+   - **Regras de Negócio:** O pedido não pode ser cancelado se o livro saiu para a entrega (RN06)
 
-**7. Acompanhar pedido
+**7. Acompanhar pedido (CSU06)**
+   - **Sumário →** Após aprovação da compra, o cliente recebe um protocolo para acompanhar o status de sua compra.
+   - **Ator primário →** Cliente
+   - **Ator secundário →** Logística
+   - **Pré-condições:**
+     - Um pedido foi feito e aprovado
+     - Logística começa o processo de separação dos produtos
+   - **Fluxo Principal:**
+     1. O cliente faz o pedido
+     2. A compra é aprovada pelo Sistema Financeiro
+     3. Logística entra em processo de separação dos produtos
+     4. Logística envia um protocolo para o cliente acompanhar o status de seu pedido
+   - **Pós-condição:** Cliente monitora o status de sua compra
 
 #### Autor
 
-**1. Publica novo livro no sistema (CSU08)**
+**1. Publica novo livro no sistema (CSU07)**
    - **Sumário →** O autor adiciona um novo livro no sistema
    - **Ator primário →** Autor
-   - **Autor secundário →** Sistema de cadastro
+   - **Ator secundário →** Sistema de validação de cadastro
    - **Pré-condições:**
      - A conta utilizada deve ser do tipo autor
    - **Fluxo Principal:**
-     1. O autor solicita o registro de um livro
+     1. O autor solicita o publicação de um livro
      2. O autor realiza o preenchimento das informações necessárias para cadastrar o livro
      3. O sistema verifica as informações 
-     4. O sistema aprova o registro do livro
+     4. O sistema aprova a publicação do livro
      5. O sistema publica o livro na base de dados
-   - **Fluxo alternativo (4):** O sistema não aprovou o registro do livro
+   - **Fluxo alternativo (4):** O sistema não aprovou a publicação do livro
      1. O sistema retorna ao autor que o livro não foi aprovado
-     2. O sistema identifica o problema no registro do livro e mostra ao autor
+     2. O sistema identifica o problema no registro do livro e notifica o autor
      3. Voltar ao passo 2
-   - **Pós-condição:** Um novo livro é adicionado ao sistema
-   - **Regras de Negócio:** O autor não pode registrar um livro que já existe no banco de dados (RN07)
+   - **Pós-condição:** Um novo livro é publicado no sistema
+   - **Regras de Negócio:** O autor não pode publicar um livro que já existe no banco de dados (RN05)
 
 #### Logística
 
-**1. Disponibiliza e Atualiza o Status do Pedido (CSU10)**
-   - **Sumário →** o sistema mostra o estado do pedido
-   - **Ator primário →** Loja
+**1. Disponibiliza e Atualiza o Status do Pedido (CSU08)**
+   - **Sumário →** Logística mostra o status do pedido
+   - **Ator primário →** Logística
    - **Pré-condições:**
-     - O pedido foi feito
+     - O pedido foi efetuado
    - **Fluxo Principal:**
-     1. O usuário solicita a verificação do status do pedido
-     2. O sistema verifica o estado da compra
-     3. Retorna ao usuário o estado da compra
+     1. Logística entra em processo de separação do pedido
+     2. Logística disponibiliza o status do pedido ao cliente
    - **Pós-condição:** O sistema mostra o status do pedido
-   - **Regras de Negócio:** N/A
 
-**2. Despachar pedido
+**2. Despachar pedido (CSU09)**
+   - **Sumário →** Logística faz o armazenamento e transporte do produto comprado.
+   - **Ator primário →** Logística
+   - **Ator secundário →** Sistema Financeiro
+   - **Pré-condições:**
+     - O cliente efetuou a compra
+     - O pagamento foi aprovado
+   - **Fluxo Principal:**
+     1. O cliente realizou a compra.
+     2. O pagamento foi aprovado.
+     3. Logística recebe o pedido e separa os produtos.
+     4. Logística envia protocolo para status do pedido ao cliente.
+     5. Logística envia o produto para a transportadora.
+     6. Pedido chega na casa do cliente.
+   - **Regras de Negócio: Os produtos só são separados quando a Logística recebe a validação do pagamento pelo Sistema Financeiro (RN07)
+
 
 #### Sistema Financeiro
 
 **1. Validar Pagamento (CSU10)**
-   - **Sumário →** O sistema de faturamento verifica se o meio de pagamento é válido
+   - **Sumário →** O Sistema Financeiro verifica se o meio de pagamento é válido
    - **Ator primário →** Sistema financeiro
-   - **Ator secundário →** Usuário
+   - **Ator secundário →** Cliente
    - **Pré-condições:**
-     - O usuário pagou a compra
+     - O cliente efetuou o pagamento do pedido
    - **Fluxo Principal:**
-     1. O usuário insere na plataforma as informações necessárias para compra (número de cartão de crédito/débito)
-     2. Sistema de faturamento identifica ou não se as informações fornecidas são válidas
+     1. O cliente insere na plataforma as informações necessárias para compra (número de cartão de crédito/débito)
+     2. Sistema Financeiro identifica ou não, se as informações fornecidas são válidas
      3. Caso informações válidas, o cliente recebe um aviso alertando que a compra foi aprovada
-   - **Fluxo Alternativo ( ):** A compra não foi aprovada
-     1. Um aviso é emitido ao usuário informando que algo deu errado em sua compra
+   - **Fluxo Alternativo(2):** A compra não foi aprovada
+     1. Um aviso é emitido ao cliente informando que algo deu errado em sua compra
+     2. Volta a etapa 1
    - **Pós-condição: A compra é faturada e começa a ser preparada para ser despachada para o cliente
-   - **Regras de Negócio: A compra só deve ser aprovada quando o sistema de faturamento verificar que os dados fornecidos do usuário e cartão são válidos (RN05)
+   - **Regras de Negócio: A compra só deve ser aprovada quando o sistema Financeiro verificar que os dados fornecidos pwlo cliente e cartão são válidos (RN03)
 
 
 #### Sistema de Validação de Cadastro
 
 **1. Afiliar um cliente (CSU11)**
-   - **Sumário →** O usuário cria uma conta
-   - **Ator primário →** Usuário
-   - **Ator secundário →** Sistema de cadastro
+   - **Sumário →** O cliente cria uma conta
+   - **Ator primário →** cliente
+   - **Ator secundário →** Sistema de validação de cadastro
    - **Pré-condições:**
      - Possuir um email válido
    - **Fluxo Principal:**
-     1. Usuário seleciona o tipo de conta
+     1. Cliente seleciona o tipo de conta (Leitor ou Autor)
      2. Preenche as informações pedidas 
      3. Sistema envia um email de confirmação
-     4. Usuário confirma o email
+     4. Cliente confirma o email
      5. Sistema finaliza a criação da conta
-   - **Fluxo Alternativo (1):** Usuário seleciona o tipo de conta “Autor”
-     1. O usuário precisa aplicar com antecedência em um “programa de autores” e enviar a documentação caso aprovado
+   - **Fluxo Alternativo (1):** Cliente seleciona o tipo de conta “Autor”
+     1. O cliente precisa aplicar com antecedência em um “programa de autores” e enviar a documentação caso aprovado
      2. Retorna ao passo 2
    - **Pós-condição:** O sistema registrou a conta criada 
-   - **Regras de Negócio:** Um email não pode ser utilizado em mais de uma conta (RN06)
-
-
+   - **Regras de Negócio:** Um email não pode ser utilizado em mais de uma conta (RN04)
