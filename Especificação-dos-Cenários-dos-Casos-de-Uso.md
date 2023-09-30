@@ -46,15 +46,16 @@ Algumas regras iniciais do negócio também foram identificadas para o sistema. 
 
 Nessa aplicação, o analista identificou e documentou os seguintes atores: 
 
-* **Usuário:** indivíduo que utilizará o sistema para compra de livros e controle de leituras.
-* **Sistema de Cadastro:** este sistema legado é responsável por fornecer informações cadastrais sobre os usuários.  
-* **Sistema de Faturamento:** este sistema legado tem interesse em obter informações referentes aos métodos de pagamento dos usuários para realizar o controle de pedidos.
-* **Loja:** fornece dados sobre estoque e é responsável pelas etapas, desde a disponibilidade do livro até o transporte dele ao cliente. 
+* **Cliente:** indivíduo que utilizará o sistema para compra de livros e controle de leituras.
 * **Autor:** além de leitor, é também responsável por cadastrar novos livros (de sua autoria).
+* **Sistema de Validação de Cadastro:** este sistema legado é responsável por fornecer informações cadastrais sobre os usuários.  
+* **Sistema de Financeiro:** este sistema legado tem interesse em obter informações referentes aos métodos de pagamento dos usuários para realizar o controle de pedidos.
+* **Logística:** fornece dados sobre estoque e é responsável pelas etapas, desde a disponibilidade do livro até o transporte dele ao cliente. 
 
 ### Descrição de Casos de Uso
  
 #### Cliente
+ 
 **1. Colocar o livro na lista de desejo (CSU00)**
    - **Sumário →** O usuário adiciona um livro na prateleira 
    - **Ator Primário →** Usuário
@@ -144,6 +145,8 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição:** O pedido é cancelado
    - **Regras de Negócio:** O pedido não pode ser cancelado se o livro saiu para a entrega (RN08)
 
+**7. Acompanhar pedido
+
 #### Autor
 
 **1. Publica novo livro no sistema (CSU08)**
@@ -179,6 +182,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição:** O sistema mostra o status do pedido
    - **Regras de Negócio:** N/A
 
+**2. Despachar pedido
 
 #### Sistema Financeiro
 
@@ -200,7 +204,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 
 #### Sistema de Validação de Cadastro
 
-**1. Cadastrar uma conta (CSU11)**
+**1. Afiliar um cliente (CSU11)**
    - **Sumário →** O usuário cria uma conta
    - **Ator primário →** Usuário
    - **Ator secundário →** Sistema de cadastro
