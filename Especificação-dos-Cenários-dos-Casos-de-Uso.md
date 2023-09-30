@@ -59,7 +59,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 ### Descrição de Casos de Uso
  
 #### Usuário
-**1. Adicionar livro na prateleira (CSU00)**
+**1. Colocar o livro na lista de desejo (CSU00)**
    - **Sumário →** O usuário adiciona um livro na prateleira 
    - **Ator Primário →** Usuário
    - **Pré-condições:**
@@ -75,24 +75,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condições:** O livro foi inserido em uma prateleira ou mudado de prateleira
    - **Regras de Negócio:** Não pode colocar um livro em mais de uma prateleira (RN00)
 
-**2. Retirar um livro da prateleira (CSU01)**
-   - **Sumário →**  O usuário exclui o livro de uma prateleira
-   - **Ator primário →** Usuário
-   - **Pré-condições:**
-     - O livro já deve estar inserido em uma prateleira
-   - **Fluxo Principal:**
-     1. O usuário escolhe o livro que deseja retirar
-     2. O usuário decide se ele exclui totalmente da prateleira ou move para outra prateleira
-     3. O usuário confirma a execução
-     4. O sistema atualiza as prateleiras com a nova versão
-   - **Fluxo Alternativo (2):** O usuário decide mudar de prateleira
-     1. O sistema disponibiliza as possíveis prateleiras que podem ser adicionadas (conforme a regra RN01)
-     2. O usuário escolhe a prateleira e confirma a execução
-     3. O sistema remove o livro da prateleira anterior e adiciona na prateleira selecionada
-   - **Pós-condição:** O livro foi excluído da prateleira e/ou adicionado em outra prateleira
-   - **Regras de Negócio:** Não pode colocar um livro em mais de uma prateleira/categoria (RN01)
-
-**3. Adicionar Avaliação (CSU02)**
+**2. Adicionar Avaliação (CSU02)**
    - **Sumário →** O usuário avalia (dá uma nota) o livro
    - **Ator primário →** Usuário
    - **Pré-condições:**
@@ -105,21 +88,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição:** O livro é avaliado
    - **Regras de Negócio:** Um usuário só poderá adicionar uma avaliação quando mover o livro para a estante “lidos” (RN03)
 
-**4. Adicionar comentário (CSU03)**
-   - **Sumário →** O usuário adiciona um comentário
-   - **Ator primário →** Usuário
-   - **Pré-condições:**
-     - O usuário deve estar registrado no sistema (log in)
-   - **Fluxo Principal:**
-     1. O usuário seleciona “adicionar comentário”
-     2. O usuário escreve um comentário e publica
-     3. O sistema adiciona o comentário na página do livro
-   - **Fluxo Alternativo (2):** O usuário decide alterar o comentário
-   - **Fluxo Alternativo (2):** O usuário decide excluir o comentário
-   - **Pós-condição:** Será publicado ou excluído um comentário
-   - **Regras de Negócio:** N/A
-
-**5. Visualizar recomendações (CSU04)**
+**3. Visualizar recomendações (CSU04)**
    - **Sumário →** O usuário visualiza suas recomendações
    - **Ator primário →** Usuário
    - **Pré-condições:**
@@ -131,7 +100,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição:** É disponibilizado uma lista de livros recomendados
    - **Regras de Negócio:** Um usuário, apenas conseguirá ter acesso a indicações de livros, quando tiver a partir de 10 livros em sua estante de “lidos" e que foram avaliados (RN02)
 
-**6. Adicionar Livro no Carrinho de Compras (CSU05)**
+**4. Adicionar Livro no Carrinho de Compras (CSU05)**
    - **Sumário →** O usuário adiciona o livro selecionado no carrinho de compras
    - **Ator primário →** Usuário
    - **Ator secundário →** Loja
@@ -144,7 +113,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição:** O livro é adicionado no carrinho de compras
    - **Regras de Negócio:** O(s) livro(s) deve(m) estar disponível no estoque da loja, caso contrário um aviso deve aparecer ao usuário indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de usuário devem estar preenchidas (RN04)
 
-**7. Realizar pedido (CSU06)**
+**5. Realizar pedido (CSU06)**
    - **Sumário →** O usuário finaliza e paga sua compra
    - **Ator primário →** Usuário
    - **Ator secundário →** Loja
@@ -161,8 +130,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
    - **Pós-condição:** A compra é finalizada e o usuário foi direcionado para acompanhar o status do pedido
    - **Regras de Negócio:** N/A
 
-
-**8. Cancelar o Pedido (CSU07)**
+**6. Cancelar o Pedido (CSU07)**
    - **Sumário →** O usuário cancela o pedido feito
    - **Ator primário →** Usuário
    - **Ator secundário →** Loja
