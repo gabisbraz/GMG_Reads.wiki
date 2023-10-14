@@ -19,7 +19,7 @@ O estudo de caso constitui-se de uma loja de livros que precisa de uma aplicaç�
  
 **R7.** O sistema deve se comunicar com a Instituição financeira para informar transações realizadas pelos clientes. 
  
-**R7.** O sistema deve se comunicar com a Logística para informar o status da compra. 
+**R8.** O sistema deve se comunicar com a Logística para informar o status da compra. 
 
 --- 
  
