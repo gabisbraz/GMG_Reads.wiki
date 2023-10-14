@@ -14,12 +14,10 @@ O estudo de caso constitui-se de uma loja de livros que precisa de uma aplicaç�
 **R4.** O sistema deve manter informações cadastrais sobre os livros.
  
 **R5.** O sistema deve permitir que os clientes realizem avaliações e comentários sobre os livros.
+  
+**R6.** O sistema deve se comunicar com a Instituição financeira para informar transações realizadas pelos clientes. 
  
-**R6.** O sistema deve se comunicar com o Sistema de validação de cadastro para obter informações dos clientes para manter o histórico de compras.
- 
-**R7.** O sistema deve se comunicar com a Instituição financeira para informar transações realizadas pelos clientes. 
- 
-**R8.** O sistema deve se comunicar com a Logística para informar o status da compra. 
+**R7.** O sistema deve se comunicar com a Logística para informar o status da compra. 
 
 --- 
  
@@ -48,9 +46,8 @@ Algumas regras iniciais do negócio também foram identificadas para o sistema. 
 Nessa aplicação, o analista identificou e documentou os seguintes atores: 
 
 * **Cliente:** indivíduo que utilizará o sistema para compra de livros e controle de leituras.
-* **Autor:** além de leitor, é também responsável por cadastrar novos livros (de sua autoria).
-* **Sistema de Validação de Cadastro:** este sistema legado é responsável por fornecer informações cadastrais sobre os clientes.  
-* **Sistema de Financeiro:** este sistema legado tem interesse em obter informações referentes aos métodos de pagamento dos clientes para realizar o controle de pedidos.
+* **Autor:** além de leitor, é também responsável por publicar novos livros (de sua autoria).
+* **Instituição financeira:** é responsável pelo método de pagamento do cliente e o pagamento do autor.
 * **Logística:** fornece dados sobre estoque e é responsável pelas etapas, desde a disponibilidade do livro até o transporte dele ao cliente. 
 
 ### Descrição de Casos de Uso
