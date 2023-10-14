@@ -1,5 +1,5 @@
 ## Diagrama de Casos de Uso
-![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/15141e10-8dbf-42d6-b8ed-f332a5d0d605)
+![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/b8d9a33f-662a-4750-90ec-5b87f0259c9c)
 
 
 ## Descrição da situação
