@@ -30,24 +30,17 @@ Algumas regras iniciais do negócio também foram identificadas para o sistema. 
 * **Descrição:** Um cliente, apenas conseguirá ter acesso a indicações de livros individuais, quando tiver adicionado a partir de 1 livro em sua lista de desejo ou carrinho de compra.
   
 #### Finalizar o carrinho de compras (RN02)
-* **Descrição:** O(s) livro(s) deve(m) estar disponível(eis) no estoque da loja, caso contrário um aviso deve aparecer ao cliente indicando a impossibilidade de compra daquele artigo. Além disso, as informações de pagamento e cadastro de cliente devem estar preenchidas.
-
-#### Aprovação da compra (RN03) 
-* **Descrição:** A compra só deve ser aprovada quando o sistema financeiro verificar que os dados fornecidos do cliente e cartão são válidos.
+* **Descrição:** O(s) livro(s) deve(m) estar disponível(eis) no estoque da loja, caso contrário um aviso deve aparecer ao cliente indicando a impossibilidade de compra daquele artigo.
  
-#### Criação de conta (RN04)
+#### Criação de conta (RN03)
 * **Descrição:** Um email não pode ser utilizado em mais de uma conta.
  
-#### Registrar um livro (RN05)
+#### Registrar um livro (RN04)
 * **Descrição:** O autor não pode registrar um livro que já existe no banco de dados.
  
-#### Cancelamento do pedido (RN06)
+#### Cancelamento do pedido (RN05)
 * **Descrição:** O pedido não pode ser cancelado se o livro saiu para a entrega
-
-#### Preparo dos produtos pela logística (RN07)
-* **Descrição:** Os produtos só são separados quando a Logística recebe a validação do pagamento pelo Sistema Financeiro.
-
-  
+ 
 ---
 
 ## Documentação do MCU
