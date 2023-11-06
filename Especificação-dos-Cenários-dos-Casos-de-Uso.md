@@ -1,6 +1,5 @@
 ## Diagrama de Casos de Uso
-![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/b8d9a33f-662a-4750-90ec-5b87f0259c9c)
-
+![image](https://github.com/gabisbraz/GMG_Reads/assets/103691965/91502a5d-18e9-44a2-9537-6c3c66b61261)
 
 ## Descrição da situação
 O estudo de caso constitui-se de uma loja de livros que precisa de uma aplicação web / mobile para servir como loja virtual. Após o levantamento de requisitos inicial desse sistema, os analistas chegaram à seguinte lista de requisitos funcionais: 
