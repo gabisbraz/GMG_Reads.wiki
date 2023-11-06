@@ -52,5 +52,5 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 
 ### Descrição de Casos de Uso
 
-[Clique aqui para visualizar os Casos de Uso!](https://github.com/gabisbraz/GMG_Reads/files/13272698/Especificacao.Caso.de.Uso.docx)
+[Clique aqui para visualizar os Casos de Uso!](https://github.com/gabisbraz/GMG_Reads/files/13272698/Especificacao.Caso.de.Uso.docx.pdf)
 
