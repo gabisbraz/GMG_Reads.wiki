@@ -4,6 +4,5 @@
 ## Realizar Pedido
 ![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/5108b2b2-f7da-47c2-aad9-ed168e50c740)
 
-
 ## Cancelar Pedido
-
+![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/0b07ff36-9ecb-422e-9b34-be0f9c135cfb)
