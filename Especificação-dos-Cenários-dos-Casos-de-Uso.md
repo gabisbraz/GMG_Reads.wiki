@@ -50,5 +50,7 @@ Nessa aplicação, o analista identificou e documentou os seguintes atores:
 * **Logística:** fornece dados sobre estoque e é responsável pelas etapas, desde a disponibilidade do livro até o transporte dele ao cliente. 
 
 ### Descrição de Casos de Uso
+ 
+[Clique aqui para ver a descrição dos casos de uso!](https://github.com/gabisbraz/GMG_Reads/files/13320845/Especificacao.Caso.de.Uso.docx.pdf)
 
-[Clique aqui para visualizar os Casos de Uso!](https://github.com/gabisbraz/GMG_Reads/files/13272826/Especificacao.Caso.de.Uso.pdf)
+
