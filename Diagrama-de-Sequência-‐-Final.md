@@ -1,8 +1,8 @@
 ## Publicar Livro - Gabriella Braz
-![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/b3561d12-ddbc-4686-80e5-96ec653d76ce)
+![image](https://github.com/gabisbraz/GMG_Reads/assets/103691965/a74ba7ea-7164-4d84-8a00-f4fe9c60af08)
 
 ## Realizar Pedido - Giovana Liao
-![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/5108b2b2-f7da-47c2-aad9-ed168e50c740)
-
-## Cancelar Pedido - Maria Julia Pádua
-![image](https://github.com/gabisbraz/GMG_Reads/assets/96640975/0b07ff36-9ecb-422e-9b34-be0f9c135cfb)
+![image](https://github.com/gabisbraz/GMG_Reads/assets/103691965/4c9bf9aa-b8cf-4a5e-b4d0-c37d4833d4eb)
+ 
+## Cancelar Pedido - Maria Julia de Pádua
+![image](https://github.com/gabisbraz/GMG_Reads/assets/103691965/8eb32054-ef55-4d05-ae6a-e87a9d710e2e)
