@@ -5,4 +5,4 @@
 ![cliente](https://github.com/gabisbraz/GMG_Reads/assets/103691965/6201cb96-a0bb-4a1b-8080-82173186a34b)
  
 ## Cancelar Pedido - Maria Julia de Pádua
-![cancelar pedido](https://github.com/gabisbraz/GMG_Reads/assets/103691965/42d681bf-20bb-4757-a98e-4f05d933571b)
+![cancelar pedido](https://github.com/gabisbraz/GMG_Reads/assets/103691965/a8ed37b2-df17-4429-86ce-1927686c17e6)
